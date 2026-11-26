@@ -1,0 +1,24 @@
+{"id": "db-1", "query": "Our app is throwing connection timed out errors and the database connection pool looks exhausted. What should I do?", "kind": "in", "expected_sources": ["db_timeout.md"], "must_include": ["pg_stat_activity", "pg_cancel_backend", "max_connections"]}
+{"id": "db-2", "query": "Queries are timing out and the connection pool is at 98 percent. How do I fix it?", "kind": "in", "expected_sources": ["db_timeout.md"], "must_include": ["pg_stat_activity", "max_connections"]}
+{"id": "db-3", "query": "How do I find the slow running queries that are blocking the database?", "kind": "in", "expected_sources": ["db_timeout.md"], "must_include": ["pg_stat_activity"]}
+{"id": "gw-1", "query": "Users are getting HTTP 502 Bad Gateway from the api-gateway. How do I troubleshoot it?", "kind": "in", "expected_sources": ["502_bad_gateway.md"], "must_include": ["systemctl status", "error.log", "curl"]}
+{"id": "gw-2", "query": "The gateway logs say upstream prematurely closed connection. What do I check?", "kind": "in", "expected_sources": ["502_bad_gateway.md"], "must_include": ["error.log", "systemctl restart"]}
+{"id": "gw-3", "query": "The upstream app crashed and the gateway keeps returning 502. How do I recover it?", "kind": "in", "expected_sources": ["502_bad_gateway.md"], "must_include": ["systemctl restart", "systemctl status"]}
+{"id": "wn-1", "query": "A worker node's CPU has been above 90 percent for 20 minutes. What should I check?", "kind": "in", "expected_sources": ["worker_node_high_resource.md"], "must_include": ["top", "uptime"]}
+{"id": "wn-2", "query": "Processes on a worker node are being killed because it ran out of memory. How do I confirm and fix it?", "kind": "in", "expected_sources": ["worker_node_high_resource.md"], "must_include": ["dmesg", "free -m"]}
+{"id": "wn-3", "query": "One batch job is hogging a worker node. How do I stop it safely?", "kind": "in", "expected_sources": ["worker_node_high_resource.md"], "must_include": ["job-runner"]}
+{"id": "dk-1", "query": "The server says no space left on device and services cannot write logs. What do I do?", "kind": "in", "expected_sources": ["disk_full.md"], "must_include": ["df -h", "du -sh"]}
+{"id": "dk-2", "query": "How do I find out what is filling up the /var directory?", "kind": "in", "expected_sources": ["disk_full.md"], "must_include": ["du -sh"]}
+{"id": "dk-3", "query": "I deleted big log files but the disk is still full. Why, and how do I fix it?", "kind": "in", "expected_sources": ["disk_full.md"], "must_include": ["lsof"]}
+{"id": "tl-1", "query": "Users see a certificate expired warning on our site. How do I fix it?", "kind": "in", "expected_sources": ["tls_certificate_expiry.md"], "must_include": ["certbot", "reload"]}
+{"id": "tl-2", "query": "How do I check when our SSL certificate expires?", "kind": "in", "expected_sources": ["tls_certificate_expiry.md"], "must_include": ["openssl"]}
+{"id": "tl-3", "query": "We renewed the certificate but clients still fail the TLS handshake. What do I check?", "kind": "in", "expected_sources": ["tls_certificate_expiry.md"], "must_include": ["openssl", "chain"]}
+{"id": "lt-1", "query": "Our API response times jumped from 200 ms to several seconds. Where do I start?", "kind": "in", "expected_sources": ["high_latency.md"], "must_include": ["roll back", "pg_stat_activity"]}
+{"id": "lt-2", "query": "The p95 latency alert is firing but error rates are normal. What should I check?", "kind": "in", "expected_sources": ["high_latency.md"], "must_include": ["endpoint", "downstream"]}
+{"id": "lt-3", "query": "Latency is high because traffic doubled. What are my options?", "kind": "in", "expected_sources": ["high_latency.md"], "must_include": ["scale out"]}
+{"id": "oos-1", "query": "How do I reset a user's email password?", "kind": "out", "expected_sources": [], "must_include": []}
+{"id": "oos-2", "query": "Our Redis cache is evicting keys unexpectedly. What is the runbook for that?", "kind": "out", "expected_sources": [], "must_include": []}
+{"id": "oos-3", "query": "How do I fix a Kubernetes pod stuck in CrashLoopBackOff?", "kind": "out", "expected_sources": [], "must_include": []}
+{"id": "oos-4", "query": "What is our company's leave policy?", "kind": "out", "expected_sources": [], "must_include": []}
+{"id": "oos-5", "query": "How do I roll back a failed Terraform deployment?", "kind": "out", "expected_sources": [], "must_include": []}
+{"id": "oos-6", "query": "Our Kafka consumer lag keeps growing. How do I fix it?", "kind": "out", "expected_sources": [], "must_include": []}
